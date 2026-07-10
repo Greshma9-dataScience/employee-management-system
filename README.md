@@ -4,7 +4,11 @@ A beginner-friendly SQL Employee Management System project featuring database de
 
 ##Day 26
 --Created employee_db database
+
 --Created department table
+
 --Created emplotee table
+
 --Inserting sample data
+
 --Verified records using sselect queries

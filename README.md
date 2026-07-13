@@ -25,3 +25,11 @@ A beginner-friendly SQL Employee Management System project featuring database de
 - Department reports
  
 - Subquery examples
+
+- ## Day 28
+- Created SQL Views
+- Added Stored Procedures
+- Used ROW_NUMBER()
+- Used RANK()
+- Used DENSE_RANK()
+- Practiced advanced SQL queries

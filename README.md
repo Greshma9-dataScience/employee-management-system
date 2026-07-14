@@ -33,3 +33,11 @@ A beginner-friendly SQL Employee Management System project featuring database de
 - Used RANK()
 - Used DENSE_RANK()
 - Practiced advanced SQL queries
+
+- ## Day 29
+- Created employee_logs table
+- Implemented AFTER INSERT Trigger
+- Learned START TRANSACTION
+- Used SAVEPOINT
+- Used ROLLBACK
+- Used COMMIT

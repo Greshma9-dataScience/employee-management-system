@@ -49,3 +49,5 @@ A beginner-friendly SQL Employee Management System project featuring database de
 - Added Experience Report
 - Optimized SQL Queries
 - Completed Employee Management System Project
+
+Day 30: Completed Employee Management System SQL Project 🎉

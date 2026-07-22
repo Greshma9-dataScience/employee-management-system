@@ -41,3 +41,11 @@ A beginner-friendly SQL Employee Management System project featuring database de
 - Used SAVEPOINT
 - Used ROLLBACK
 - Used COMMIT
+
+## Day 30
+- Added Indexes
+- Created HR Salary Reports
+- Added Top 3 Salary Queries
+- Added Experience Report
+- Optimized SQL Queries
+- Completed Employee Management System Project

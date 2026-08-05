@@ -11,7 +11,7 @@ A beginner-friendly SQL Employee Management System project featuring database de
 
 --Inserting sample data
 
---Verified records using sselect queries
+--Verified records using select queries
 
 ## Day 27
 - Added 12 real-world SQL quries

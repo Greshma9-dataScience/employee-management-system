@@ -7,7 +7,7 @@ A beginner-friendly SQL Employee Management System project featuring database de
 
 --Created department table
 
---Created emplotee table
+--Created employee table
 
 --Inserting sample data
 
